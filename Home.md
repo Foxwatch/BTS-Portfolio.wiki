@@ -20,6 +20,7 @@ Bonjour et bienvenue sur mon portfolio professionnel.
 Ce site a été réalisé dans le cadre de ma formation **BTS SIO SISR** à l'**UFIP**. Vous y trouverez une présentation de mon entreprise d'accueil, de mon parcours, ainsi que les compétences, situations professionnelles et la veille technologique que j'ai pu développer.
 
 Ce portfolio a pour but de démontrer, de manière **cohérente** et **illustrée**, l'ensemble des savoir-faire acquis au cours de mon alternance.
+
 ---
 ## Mon Entreprise d'Accueil : Emera
 
