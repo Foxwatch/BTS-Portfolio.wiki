@@ -20,3 +20,15 @@ Bonjour et bienvenue sur mon portfolio professionnel.
 Ce site a été réalisé dans le cadre de ma formation **BTS SIO SISR** à l'**UFIP**. Vous y trouverez une présentation de mon entreprise d'accueil, de mon parcours, ainsi que les compétences, situations professionnelles et la veille technologique que j'ai pu développer.
 
 Ce portfolio a pour but de démontrer, de manière **cohérente** et **illustrée**, l'ensemble des savoir-faire acquis au cours de mon alternance.
+---
+## Mon Entreprise d'Accueil : Emera
+
+Une partie essentielle de ma formation se déroule au sein de l'entreprise **Emera**, où j'occupe le poste de [Votre Poste, ex: Technicien Informatique en alternance].
+
+Emera est [Écrivez une brève description de l'entreprise : son secteur d'activité, sa mission principale, sa taille, etc.].
+
+Travailler chez Emera me permet d'appliquer directement les concepts vus en cours à des problématiques concrètes et de développer des compétences professionnelles solides.
+
+> Pour en savoir plus sur mes missions spécifiques et la structure de l'entreprise, je vous invite à consulter la page dédiée.
+
+**[➡️ Consulter la page Entreprise](https://www.emera.fr/)**
